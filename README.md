@@ -18,17 +18,18 @@
 
 ### 👨‍💻 Sobre mim
 
-Estudante de Engenharia de Software e desenvolvedor backend com foco em **Python**. Gosto de pegar um problema real e entregar uma ferramenta que as pessoas usem de verdade: com instalador, com deploy, no ar.
+Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e automação de processos fiscais e contábeis. Gosto de pegar um problema real e entregar uma ferramenta que as pessoas usem de verdade: com instalador, com deploy, no ar.
 
+- 💼 **No trabalho:** automações fiscais em Python (SEFAZ-CE, PGDAS), validação e cruzamento de dados entre sistemas e executáveis sob medida para a equipe.
 - 🚀 **Coloco produto no ar:** o [ReadmeVanta](https://readmevanta.vercel.app) gera READMEs de perfil para outros devs, e o [Lume](https://github.com/Davibzf/Lume) tem instalador para Windows.
 - 🤖 **IA aplicada:** transcrição com Whisper, resumos com LLMs (Gemini, Ollama) e automação.
-- 🌱 **Agora:** aprofundando em APIs com FastAPI, PostgreSQL, testes, Docker e CI/CD.
+- 🏗️ **Construindo** a [luminac](https://luminac.vercel.app), minha software house de sites, sistemas sob medida e automações.
 
 <br />
 
 ### 🛠️ Stack
 
-<img src="assets/stack.svg" width="100%" alt="Backend: Python, SQL/MySQL, APIs REST, Git · IA e dados: Whisper, LLMs, Pandas, scikit-learn · Ferramentas: Playwright, TypeScript, Vercel, Linux · Aprendendo: FastAPI, PostgreSQL, Docker, pytest, CI/CD" />
+<img src="assets/stack.svg" width="100%" alt="Backend: Python, FastAPI, APIs REST, SQL/MySQL, Git · IA e dados: Whisper, LLMs, Pandas, scikit-learn · Ferramentas: Playwright, openpyxl, TypeScript, Vercel · Aprendendo: PostgreSQL, Docker, pytest, CI/CD, AWS" />
 
 <br />
 

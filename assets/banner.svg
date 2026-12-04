@@ -46,7 +46,7 @@
     <text x="220" y="23" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" text-anchor="middle">~/davi</text>
     <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16">
       <text class="in d1" x="22" y="70"><tspan fill="#3fb950">$</tspan><tspan fill="#f0f6fc"> whoami</tspan></text>
-      <text class="in d2" x="22" y="98" fill="#8b949e">backend dev · eng. de software</text>
+      <text class="in d2" x="22" y="98" fill="#8b949e">eng. de software jr @ inovaix</text>
       <text class="in d3" x="22" y="134"><tspan fill="#3fb950">$</tspan><tspan fill="#f0f6fc"> cat stack.txt</tspan></text>
       <text class="in d4" x="22" y="162" fill="#79c0ff">python · sql · typescript · whisper</text>
       <text class="in d5" x="22" y="196"><tspan fill="#3fb950">$</tspan><tspan fill="#f0f6fc"> construindo coisas que rodam</tspan><tspan class="cur" fill="#3fb950"> █</tspan></text>
