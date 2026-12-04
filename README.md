@@ -35,20 +35,10 @@ Sou estudante de Engenharia de Software e desenvolvedor com foco em Python. Gost
 <img src="https://readmevanta.vercel.app/assets/icons/javascript.svg" width="56" height="56" alt="JavaScript" title="JavaScript" />
 <img src="https://readmevanta.vercel.app/assets/icons/mysql-dark.svg" width="56" height="56" alt="MySQL" title="MySQL" />
 <img src="https://readmevanta.vercel.app/assets/icons/playwright-dark.svg" width="56" height="56" alt="Playwright" title="Playwright" />
-<img src="https://readmevanta.vercel.app/assets/icons/pandas-dark.svg" width="56" height="56" alt="Pandas" title="Pandas" />
-<img src="https://readmevanta.vercel.app/assets/icons/vite-dark.svg" width="56" height="56" alt="Vite" title="Vite" />
-<img src="https://readmevanta.vercel.app/assets/icons/scikitlearn-dark.svg" width="56" height="56" alt="Sklearn" title="Sklearn" />
-<img src="https://readmevanta.vercel.app/assets/icons/kali-dark.svg" width="56" height="56" alt="Kali" title="Kali" />
 <br />
-<img src="https://readmevanta.vercel.app/assets/icons/vscode-dark.svg" width="56" height="56" alt="VS Code" title="VS Code" />
-<img src="https://readmevanta.vercel.app/assets/icons/ollama-dark.svg" width="56" height="56" alt="Ollama" title="Ollama" />
-<img src="https://readmevanta.vercel.app/assets/icons/jupyter-dark.svg" width="56" height="56" alt="Jupyter" title="Jupyter" />
 <img src="https://readmevanta.vercel.app/assets/icons/claude-dark.svg" width="56" height="56" alt="Claude" title="Claude" />
-<img src="https://readmevanta.vercel.app/assets/icons/aws-dark.svg" width="56" height="56" alt="AWS" title="AWS" />
 <img src="https://readmevanta.vercel.app/assets/icons/azure-dark.svg" width="56" height="56" alt="Azure" title="Azure" />
 <img src="https://readmevanta.vercel.app/assets/icons/vercel-dark.svg" width="56" height="56" alt="Vercel" title="Vercel" />
-<img src="https://readmevanta.vercel.app/assets/icons/blender-dark.svg" width="56" height="56" alt="Blender" title="Blender" />
-<img src="https://readmevanta.vercel.app/assets/icons/godot-dark.svg" width="56" height="56" alt="Godot" title="Godot" />
 
 </div>
 
