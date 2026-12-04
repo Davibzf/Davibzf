@@ -38,13 +38,13 @@ Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e a
 <div align="center">
 
 <a href="https://www.bezratech.com.br/sinvora"><img src="assets/card-sinvora.svg" width="49%" alt="Sinvora — app Windows para consultas ao SIGA e relatórios em Excel" /></a>
-<a href="https://github.com/Davibzf/Lume"><img src="assets/card-lume.svg" width="49%" alt="Lume — transcrição de áudio e vídeo local com Whisper" /></a>
+<a href="https://www.bezratech.com.br/lume"><img src="assets/card-lume.svg" width="49%" alt="Lume — transcrição de áudio e vídeo local com Whisper" /></a>
 <a href="https://readmevanta.vercel.app"><img src="assets/card-readmevanta.svg" width="49%" alt="ReadmeVanta — editor visual de README para perfis do GitHub" /></a>
 <a href="https://github.com/Davibzf/Sonarize"><img src="assets/card-sonarize.svg" width="49%" alt="Sonarize — baixa áudios, transcreve e resume com IA" /></a>
 
 <br />
 
-**[⬇️ Baixar o Lume para Windows](https://github.com/Davibzf/Lume/releases/latest/download/Lume-Setup.exe)** · **[🌐 Abrir o ReadmeVanta](https://readmevanta.vercel.app)** · **[🔐 Conhecer o Sinvora](https://www.bezratech.com.br/sinvora)**
+**[⬇️ Baixar o Lume para Windows](https://www.bezratech.com.br/lume)** · **[🌐 Abrir o ReadmeVanta](https://readmevanta.vercel.app)** · **[🔐 Conhecer o Sinvora](https://www.bezratech.com.br/sinvora)**
 
 </div>
 
