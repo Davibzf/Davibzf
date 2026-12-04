@@ -46,14 +46,7 @@ Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e a
 
 <br />
 
-### 📊 Estatísticas
-
 <div align="center">
-
-<img width="49%" src="https://readmevanta.vercel.app/api/github-stats.svg?v=2&amp;username=davibzf&amp;theme=merko" alt="Estatísticas do GitHub" />
-<img width="49%" src="https://readmevanta.vercel.app/api/top-langs.svg?v=2&amp;username=davibzf&amp;theme=merko" alt="Linguagens mais usadas" />
-
-<br /><br />
 
 <a href="https://readmevanta.vercel.app"><img src="https://readmevanta.vercel.app/made-with.svg" height="12" alt="Feito com ReadmeVanta" /></a>
 
