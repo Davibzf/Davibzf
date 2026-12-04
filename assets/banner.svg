@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0b2516"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.22"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath>
+    <style>
+      .cur { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .in { opacity: 0; animation: show .5s ease forwards; }
+      .d1 { animation-delay: .3s } .d2 { animation-delay: .9s } .d3 { animation-delay: 1.5s } .d4 { animation-delay: 2.1s } .d5 { animation-delay: 2.7s }
+      @keyframes show { to { opacity: 1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="20" fill="none" stroke="#30363d"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="64" y="92" fill="#3fb950" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" letter-spacing="2">// OLÁ, EU SOU</text>
+    <text x="62" y="152" fill="#f0f6fc" font-size="56" font-weight="800">Davi Bezerra Fraga</text>
+    <text x="64" y="196" fill="#c9d1d9" font-size="24">Desenvolvedor <tspan fill="#3fb950" font-weight="700">Backend Python</tspan> · IA aplicada</text>
+    <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15">
+      <rect x="64" y="226" width="150" height="34" rx="17" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.5"/>
+      <text x="139" y="248" fill="#3fb950" text-anchor="middle">APIs &amp; dados</text>
+      <rect x="226" y="226" width="150" height="34" rx="17" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.5"/>
+      <text x="301" y="248" fill="#3fb950" text-anchor="middle">IA &amp; LLMs</text>
+      <rect x="388" y="226" width="150" height="34" rx="17" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.5"/>
+      <text x="463" y="248" fill="#3fb950" text-anchor="middle">Automação</text>
+    </g>
+  </g>
+
+  <g transform="translate(700,52)">
+    <rect width="440" height="216" rx="12" fill="#010409" fill-opacity="0.85" stroke="#30363d"/>
+    <path d="M0 12a12 12 0 0 1 12-12h416a12 12 0 0 1 12 12v24H0z" fill="#161b22"/>
+    <circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+    <text x="220" y="23" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" text-anchor="middle">~/davi</text>
+    <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16">
+      <text class="in d1" x="22" y="70"><tspan fill="#3fb950">$</tspan><tspan fill="#f0f6fc"> whoami</tspan></text>
+      <text class="in d2" x="22" y="98" fill="#8b949e">backend dev · eng. de software</text>
+      <text class="in d3" x="22" y="134"><tspan fill="#3fb950">$</tspan><tspan fill="#f0f6fc"> cat stack.txt</tspan></text>
+      <text class="in d4" x="22" y="162" fill="#79c0ff">python · sql · typescript · whisper</text>
+      <text class="in d5" x="22" y="196"><tspan fill="#3fb950">$</tspan><tspan fill="#f0f6fc"> construindo coisas que rodam</tspan><tspan class="cur" fill="#3fb950"> █</tspan></text>
+    </g>
+  </g>
+</svg>
