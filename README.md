@@ -23,7 +23,7 @@ Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e a
 - 💼 **No trabalho:** automações fiscais em Python (SEFAZ-CE, PGDAS), validação e cruzamento de dados entre sistemas e executáveis sob medida para a equipe.
 - 🚀 **Coloco produto no ar:** o [Sinvora](https://www.bezratech.com.br/sinvora) é vendido por assinatura, o [Lume](https://github.com/Davibzf/Lume) tem instalador para Windows e o [ReadmeVanta](https://readmevanta.vercel.app) gera READMEs para outros devs.
 - 🤖 **IA aplicada:** transcrição com Whisper, resumos com LLMs (Gemini, Ollama) e automação.
-- 🏗️ **Construindo** a [luminac](https://luminac.vercel.app), minha software house de sites, sistemas sob medida e automações.
+- 🏗️ **Construindo** a [Bezratech](https://www.bezratech.com.br), minha software house de sites, sistemas sob medida e automações.
 
 <br />
 
