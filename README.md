@@ -21,7 +21,7 @@
 Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e automação de processos fiscais e contábeis. Gosto de pegar um problema real e entregar uma ferramenta que as pessoas usem de verdade: com instalador, com deploy, no ar.
 
 - 💼 **No trabalho:** automações fiscais em Python (SEFAZ-CE, PGDAS), validação e cruzamento de dados entre sistemas e executáveis sob medida para a equipe.
-- 🚀 **Coloco produto no ar:** o [Sinvora](https://www.bezratech.com.br/sinvora) é vendido por assinatura, o [Lume](https://github.com/Davibzf/Lume), o [Notavia](https://github.com/Davibzf/Notavia) e o [NexXML](https://github.com/Davibzf/NexXML) têm instalador para Windows, e o [ReadmeVanta](https://readmevanta.vercel.app) gera READMEs para outros devs.
+- 🚀 **Coloco produto no ar:** o [Sinvora](https://www.bezratech.com.br/sinvora) é vendido por assinatura, o [Lume](https://github.com/Davibzf/Lume), o [Notavia](https://github.com/Davibzf/Notavia) e o [NexXML](https://github.com/Davibzf/NexXML) têm instalador para Windows, o [Bezra Mic](https://www.bezratech.com.br/bezramic) transforma o celular em microfone do PC (Rust + Tauri no desktop, Kotlin no Android), e o [ReadmeVanta](https://readmevanta.vercel.app) gera READMEs para outros devs.
 - 📦 **Código aberto:** o [Danfly](https://github.com/Davibzf/Danfly) é um cliente Python e CLI para a API do Consulta DANFE, com todos os limites da API tratados, testes e release automática.
 - 🤖 **IA aplicada:** transcrição com Whisper, resumos com LLMs (Gemini, Ollama) e automação.
 - 🌐 **Na web:** o [Viruinvest](https://www.bezratech.com.br/viruinvest) organiza carteiras de investimento (React + FastAPI + PostgreSQL na Azure) o [Jornada Clara](https://jornadaclara.vercel.app) planeja escalas e simula a redução da jornada de 44h para 40h, e o [DragonFit](https://www.bezratech.com.br/dragonfit) é uma wiki com 2.243 fichas geradas por coleta em Python.
@@ -43,6 +43,7 @@ Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e a
 <a href="https://www.bezratech.com.br/lume"><img src="assets/card-lume.svg" width="49%" alt="Lume — transcrição de áudio e vídeo local com Whisper" /></a>
 <a href="https://www.bezratech.com.br/notavia"><img src="assets/card-notavia.svg" width="49%" alt="Notavia — baixa as NFS-e emitidas pela API do Portal Nacional" /></a>
 <a href="https://www.bezratech.com.br/nexxml"><img src="assets/card-nexxml.svg" width="49%" alt="NexXML — baixa em lote os XMLs de NFC-e pelo portal da SVRS" /></a>
+<a href="https://www.bezratech.com.br/bezramic"><img src="assets/card-bezramic.svg" width="49%" alt="Bezra Mic — celular Android como microfone do PC, por Wi-Fi ou USB" /></a>
 <a href="https://www.bezratech.com.br/viruinvest"><img src="assets/card-viruinvest.svg" width="49%" alt="Viruinvest — carteira de investimentos com dados da B3, CVM e Banco Central" /></a>
 <a href="https://jornadaclara.vercel.app"><img src="assets/card-jornadaclara.svg" width="49%" alt="Jornada Clara — escala semanal e simulação da redução de 44h para 40h" /></a>
 <a href="https://github.com/Davibzf/Danfly"><img src="assets/card-danfly.svg" width="49%" alt="Danfly — cliente Python e CLI da API do Consulta DANFE" /></a>
@@ -51,7 +52,7 @@ Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e a
 
 <br />
 
-**[⬇️ Baixar o Lume para Windows](https://www.bezratech.com.br/lume)** · **[🌐 Abrir o ReadmeVanta](https://readmevanta.vercel.app)** · **[🧾 Baixar o Notavia](https://www.bezratech.com.br/notavia)** · **[🧾 Baixar o NexXML](https://www.bezratech.com.br/nexxml)** · **[🔐 Conhecer o Sinvora](https://www.bezratech.com.br/sinvora)** · **[🗓️ Abrir o Jornada Clara](https://jornadaclara.vercel.app)**
+**[⬇️ Baixar o Lume para Windows](https://www.bezratech.com.br/lume)** · **[🌐 Abrir o ReadmeVanta](https://readmevanta.vercel.app)** · **[🧾 Baixar o Notavia](https://www.bezratech.com.br/notavia)** · **[🧾 Baixar o NexXML](https://www.bezratech.com.br/nexxml)** · **[🎙️ Baixar o Bezra Mic](https://www.bezratech.com.br/bezramic)** · **[🔐 Conhecer o Sinvora](https://www.bezratech.com.br/sinvora)** · **[🗓️ Abrir o Jornada Clara](https://jornadaclara.vercel.app)**
 
 </div>
 
