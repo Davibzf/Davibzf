@@ -58,6 +58,25 @@ Engenheiro de Software Jr na **Inovaix**, focado em **backend Python**, APIs e a
 
 <br />
 
+### 📊 Ciência de dados e machine learning
+
+| Projeto | Área |
+|---|---|
+| [Netflix Data Analysis](https://github.com/Davibzf/Netflix-data-analysis) | Análise exploratória de dados de streaming |
+| [ArmsTrack (1933–2024)](https://github.com/Davibzf/ArmsTrack-1933-2024) | Análise histórica de dados |
+| [Churn Analysis with Python](https://github.com/Davibzf/Churn-Analysis-with-Python) | Análise de retenção de clientes |
+| [Machine Learning Credit Scoring](https://github.com/Davibzf/Machine-Learning-Credit-Scoring) | Modelagem de risco de crédito |
+
+### 🧪 Estudos e experimentos
+
+- [Super Trunfo em C](https://github.com/Davibzf/Super-Trunfo-em-c) — lógica de programação em C.
+- [Banco de dados](https://github.com/Davibzf/banco-de-dados-rev) — estudos de bancos de dados.
+- [ML Voice Assistant](https://github.com/Davibzf/ML-Voice-Assistant) — protótipo de assistente de voz.
+- [Sonarize](https://github.com/Davibzf/Sonarize) — transcrição e resumo de áudio.
+- [WebPeek](https://github.com/Davibzf/WebPeek) — ferramenta de inspeção de recursos web.
+
+<br />
+
 <div align="center">
 
 <a href="https://readmevanta.vercel.app"><img src="https://readmevanta.vercel.app/made-with.svg" height="12" alt="Feito com ReadmeVanta" /></a>
